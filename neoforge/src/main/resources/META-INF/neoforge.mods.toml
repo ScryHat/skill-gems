@@ -8,6 +8,19 @@ version="${version}"
 displayName="ScryHat Skill Gems"
 description="Minecraft mod for skill gems."
 
+[[mixins]]
+config="skill_gems.mixins.json"
+
+[[dependencies.scryhat_skill_gems]]
+modId="spell_engine"
+type="required"
+versionRange="[1.10.9,1.10.10)"
+
+[[dependencies.scryhat_skill_gems]]
+modId="spell_power"
+type="required"
+versionRange="[1.6.2,)"
+
 [[dependencies.scryhat_skill_gems]]
 modId="neoforge"
 type="required"

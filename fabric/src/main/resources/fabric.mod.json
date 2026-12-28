@@ -4,9 +4,14 @@
   "version": "${version}",
   "name": "ScryHat Skill Gems",
   "entrypoints": {
-    "main": ["com.scryhat.skillgems.SkillGemsFabric"]
+    "main": ["com.scryhat.skillgems.SkillGemsFabric"],
+    "client": ["com.scryhat.skillgems.SkillGemsClient"]
   },
+  "mixins": ["skill_gems.mixins.json"],
   "depends": {
+    "fabric-api": "*",
+    "spell_engine": "=1.10.9",
+    "spell_power": ">=1.6.2",
     "fabricloader": ">=0.20.1",
     "minecraft": "26.2",
     "java": ">=25"

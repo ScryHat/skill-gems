@@ -1,0 +1,14 @@
+{
+  "school":"spell_power:fire","tier":0,"range":64,
+  "active":{"cast":{"duration":1.5,"animation":{"id":"spell_engine:one_handed_projectile_charge"},"sound":{"id":"spell_engine:generic_fire_casting"}}},
+  "release":{"animation":{"id":"spell_engine:one_handed_projectile_release"}},
+  "target":{"type":"AIM","aim":{}},
+  "deliver":{"type":"PROJECTILE","projectile":{
+    "launch_properties":{"sound":{"id":"spell_engine:generic_fire_release"}},
+    "projectile":{"client_data":{"light_level":12,"travel_particles":[
+      {"id":"spell_engine:flame","appearance":{},"batch":{"shape":"CIRCLE","anchor":"ENTITY","alignment":"LOOK","count":4,"max_speed":0.08}}
+    ]}}
+  }},
+  "impacts":[{"action":{"type":"DAMAGE","damage":{"spell_power_coefficient":0.8}}}],
+  "cost":{"durability":0,"exhaust":0,"cooldown":{"duration":3,"haste_affected":false,"hosting_item":false,"proportional":false,"attempt_duration":0}}
+}

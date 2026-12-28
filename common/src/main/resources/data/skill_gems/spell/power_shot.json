@@ -1,0 +1,12 @@
+{
+  "school":"spell_power:physical_ranged","tier":0,
+  "active":{"cast":{
+    "type":"CHARGE","duration":1.5,"haste_affected":false,
+    "charge":{"min_release_ratio":0,"curve":"LINEAR"},
+    "animation":{"id":"spell_engine:archery_pull"},"animates_ranged_weapon":true
+  }},
+  "release":{"animation":{"id":"spell_engine:archery_release"}},
+  "target":{"type":"NONE"},
+  "deliver":{"type":"CUSTOM","custom":{"handler":"skill_gems:power_shot"}},
+  "cost":{"durability":0,"exhaust":0,"cooldown":{"duration":6,"haste_affected":false,"hosting_item":false,"proportional":false,"attempt_duration":0}}
+}

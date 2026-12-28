@@ -1,0 +1,13 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "skill_gems:skill_id",
+    "cases": [
+      {"when":"skill_gems:fireball","model":{"type":"minecraft:model","model":"skill_gems:item/fireball"}},
+      {"when":"skill_gems:cleave","model":{"type":"minecraft:model","model":"skill_gems:item/cleave"}},
+      {"when":"skill_gems:power_shot","model":{"type":"minecraft:model","model":"skill_gems:item/power_shot"}}
+    ],
+    "fallback": {"type":"minecraft:model","model":"skill_gems:item/skill_gem"}
+  }
+}

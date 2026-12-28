@@ -1,0 +1,11 @@
+{
+  "school": "spell_power:physical_melee", "range": 0, "range_mechanic": "MELEE", "tier": 0,
+  "active": {"cast":{"duration":0,"haste_affected":false,"animation_pitch":false}},
+  "release": {"sound":{"id":"spell_engine:weapon_cleave"}},
+  "target": {"type":"NONE"},
+  "deliver": {
+    "type":"CUSTOM","custom":{"handler":"skill_gems:cleave"},
+    "melee":{"attacks":[{"id":"sweep","duration":15,"delay":0.33333334,"damage_bonus":0.3,"hitbox":{"arc":160}}]}
+  },
+  "cost": {"durability":0,"exhaust":0,"cooldown":{"duration":4,"haste_affected":false,"hosting_item":false,"proportional":false,"attempt_duration":0}}
+}

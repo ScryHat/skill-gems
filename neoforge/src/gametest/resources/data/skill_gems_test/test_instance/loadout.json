@@ -1,0 +1,5 @@
+{
+  "type":"minecraft:function", "environment":"minecraft:default",
+  "function":"skill_gems_test:loadout", "structure":"minecraft:empty",
+  "max_ticks":80, "padding":18
+}

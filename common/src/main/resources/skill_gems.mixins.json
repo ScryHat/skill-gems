@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.scryhat.skillgems.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerStateMixin", "AppliedEquipment", "BasicAttackMixin", "PiercingEnergyMixin", "BetterCombatEnergyMixin",
+    "FireballSourcesMixin", "FireballReleaseMixin", "FireballSpawnMixin", "FireballCooldownMixin", "FireballImpactMixin",
+    "PowerShotArrowMixin", "PowerShotDrawMixin", "PowerShotSelectionMixin"
+  ],
+  "client": [
+    "EnergyHudMixin", "CleaveHandMixin", "CleaveModelMixin", "PowerShotCancelMixin", "PowerShotTrailMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

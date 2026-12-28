@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="skill_gems_test"
+version="1.0.0"
+displayName="Skill Gems tests"
