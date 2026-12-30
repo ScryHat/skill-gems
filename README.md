@@ -132,3 +132,21 @@ Distributables are in `fabric/build/libs/` and `neoforge/build/libs/`. GameTests
 run in isolated loader build folders. To test optional integrations, run one
 loader's `runGametest` task with `-PentitySkills=/path/to/matching.jar` and/or
 `-PdamageTypes=/path/to/matching.jar`. These jars are test-only, never bundled.
+
+## Releases
+
+Skill Gems is unpublished. Merge the shared catalog entry first. Only a new
+release intent in root `release.json` requests publication. The file must
+contain exactly `version`, `channel` and a plain-text `changelog`. Use `x.y.z`
+with `stable` or `x.y.z-beta.N` with `beta`.
+
+For an intentional release, update `subprojects.version` in the root
+`build.gradle` alongside `release.json`. The publisher does not inject a
+version: both built JARs must declare the exact manifest version in
+`fabric.mod.json` and `META-INF/neoforge.mods.toml`, respectively.
+
+Pushes and pull requests run the Fabric and NeoForge builds and unit tests on
+Java 25. Pull requests, non-main branches and tags have read-only CI and cannot
+publish. On a `main` push the same checks must pass before the pinned ScryHat
+workflow handles release intent and catalog publication. Run the separate
+GameTests above when validating gameplay changes.
